@@ -1,0 +1,545 @@
+{
+  "0": {
+    "n": 25,
+    "pcf_mean": 41.148,
+    "pcf_median": 0.334,
+    "pcf_std": 171.936,
+    "pcf_min": 0.002,
+    "pcf_max": 850.222,
+    "spend_mean": 304.81,
+    "n_high_carbon": 2,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "polyethylene terephthalate (pet)": 68.71,
+      "corrugated box": 5.72,
+      "polypropylene (naphtha cracking)": 4.58,
+      "polystyrene": 4.1,
+      "paper (kraftliner)": 3.31,
+      "polyethylene (naphtha cracking)": 2.47,
+      "rubber (styrene-butadiene)": 1.72,
+      "acrylic adhesive": 1.62
+    }
+  },
+  "1": {
+    "n": 27,
+    "pcf_mean": 0.3906,
+    "pcf_median": 0.127,
+    "pcf_std": 0.5712,
+    "pcf_min": 0.001,
+    "pcf_max": 2.465,
+    "spend_mean": 213.63,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "acetic acid (gas)": 80.28,
+      "glass": 5.83,
+      "polypropylene (naphtha cracking)": 4.89,
+      "polyethylene (ethane cracking)": 1.9,
+      "ammonia": 1.23,
+      "paper (kraftliner)": 1.21,
+      "glycerine": 0.74,
+      "ethanol": 0.62
+    }
+  },
+  "2": {
+    "n": 42,
+    "pcf_mean": 0.3682,
+    "pcf_median": 0.199,
+    "pcf_std": 0.575,
+    "pcf_min": 0.001,
+    "pcf_max": 3.177,
+    "spend_mean": 760.66,
+    "n_high_carbon": 0,
+    "n_low_carbon": 3,
+    "top_materials": {
+      "assembly": 71.56,
+      "polypropylene (naphtha cracking)": 9.25,
+      "paper (kraftliner)": 3.95,
+      "glass": 3.01,
+      "corrugated box": 2.46,
+      "water": 1.43,
+      "polyvinyl chloride (pvc)": 0.95,
+      "glycerine": 0.83
+    }
+  },
+  "3": {
+    "n": 21,
+    "pcf_mean": 0.6062,
+    "pcf_median": 0.26,
+    "pcf_std": 0.7093,
+    "pcf_min": 0.001,
+    "pcf_max": 2.804,
+    "spend_mean": 250.65,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "ethylene glycol": 74.25,
+      "glass": 8.84,
+      "polyethylene (ethane cracking)": 4.9,
+      "polypropylene (naphtha cracking)": 1.42,
+      "iron": 1.25,
+      "paper (kraftliner)": 1.24,
+      "sodium lauryl sulfate": 1.0,
+      "glycerine": 0.95
+    }
+  },
+  "4": {
+    "n": 44,
+    "pcf_mean": 3.2376,
+    "pcf_median": 0.5075,
+    "pcf_std": 9.5172,
+    "pcf_min": 0.225,
+    "pcf_max": 37.996,
+    "spend_mean": 141.09,
+    "n_high_carbon": 3,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "polyacrylamide": 78.62,
+      "polystyrene": 15.52,
+      "tris-glycine buffer": 0.92,
+      "bis-tris": 0.87,
+      "tris": 0.62,
+      "polyester": 0.61
+    }
+  },
+  "5": {
+    "n": 27,
+    "pcf_mean": 0.2237,
+    "pcf_median": 0.096,
+    "pcf_std": 0.3554,
+    "pcf_min": 0.003,
+    "pcf_max": 1.388,
+    "spend_mean": 122.33,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "paper (kraftliner)": 83.31,
+      "polyvinyl chloride (pvc)": 2.56,
+      "polypropylene (pp)": 2.22,
+      "polyvinyl acetate (pvac)": 2.03,
+      "sodium lauryl sulfate": 1.85,
+      "polypropylene (naphtha cracking)": 1.26,
+      "aluminum (foil)": 0.93,
+      "silica gel": 0.93
+    }
+  },
+  "6": {
+    "n": 92,
+    "pcf_mean": 0.0026,
+    "pcf_median": 0.001,
+    "pcf_std": 0.0053,
+    "pcf_min": 0.001,
+    "pcf_max": 0.037,
+    "spend_mean": 230.85,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "saline solution": 87.69,
+      "protein": 8.05,
+      "sodium azide": 0.96,
+      "fluorobenzene": 0.95,
+      "glass": 0.75,
+      "protein extract": 0.54
+    }
+  },
+  "7": {
+    "n": 20,
+    "pcf_mean": 0.0309,
+    "pcf_median": 0.002,
+    "pcf_std": 0.0533,
+    "pcf_min": 0.001,
+    "pcf_max": 0.161,
+    "spend_mean": 241.41,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "saline solution": 48.54,
+      "glass": 42.11,
+      "protein": 4.92,
+      "aluminum": 1.59,
+      "rubber (natural)": 1.3,
+      "sodium azide": 0.58,
+      "fluorobenzene": 0.58
+    }
+  },
+  "8": {
+    "n": 291,
+    "pcf_mean": 0.7283,
+    "pcf_median": 0.347,
+    "pcf_std": 1.4111,
+    "pcf_min": 0.001,
+    "pcf_max": 10.044,
+    "spend_mean": 245.24,
+    "n_high_carbon": 2,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "glucose": 85.04,
+      "glass": 2.05,
+      "sodium lauryl sulfate": 1.56,
+      "glycerine": 1.53,
+      "sodium bicarbonate": 0.96,
+      "polypropylene (naphtha cracking)": 0.89,
+      "ammonia": 0.88,
+      "polystyrene": 0.6
+    }
+  },
+  "9": {
+    "n": 23,
+    "pcf_mean": 0.8722,
+    "pcf_median": 0.51,
+    "pcf_std": 1.7747,
+    "pcf_min": 0.002,
+    "pcf_max": 8.743,
+    "spend_mean": 193.71,
+    "n_high_carbon": 1,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "polyethylene (ethane cracking)": 81.82,
+      "polystyrene": 4.64,
+      "paper (kraftliner)": 3.77,
+      "corrugated box": 3.62,
+      "polypropylene (naphtha cracking)": 1.43,
+      "citric acid": 0.79,
+      "sodium carbonate": 0.79
+    }
+  },
+  "10": {
+    "n": 24,
+    "pcf_mean": 0.0185,
+    "pcf_median": 0.0035,
+    "pcf_std": 0.0598,
+    "pcf_min": 0.001,
+    "pcf_max": 0.293,
+    "spend_mean": 434.86,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "protein": 86.56,
+      "sodium phosphate": 8.98,
+      "fluorobenzene": 1.25,
+      "sodium chloride": 0.88,
+      "glass": 0.76,
+      "sodium azide": 0.7
+    }
+  },
+  "11": {
+    "n": 34,
+    "pcf_mean": 0.0082,
+    "pcf_median": 0.002,
+    "pcf_std": 0.034,
+    "pcf_min": 0.001,
+    "pcf_max": 0.2,
+    "spend_mean": 188.86,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "sodium phosphate": 48.17,
+      "glass": 32.98,
+      "protein": 10.03,
+      "rubber (natural)": 3.17,
+      "aluminum": 1.06,
+      "sodium azide": 0.88,
+      "glycerine": 0.6,
+      "sodium chloride": 0.58
+    }
+  },
+  "12": {
+    "n": 58,
+    "pcf_mean": 0.8666,
+    "pcf_median": 0.815,
+    "pcf_std": 0.7888,
+    "pcf_min": 0.002,
+    "pcf_max": 4.313,
+    "spend_mean": 427.16,
+    "n_high_carbon": 1,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "ethanol": 49.41,
+      "polypropylene (naphtha cracking)": 16.64,
+      "water": 6.86,
+      "paper (kraftliner)": 3.88,
+      "corrugated box": 3.74,
+      "sodium lauryl sulfate": 3.56,
+      "guanidine thiocyanate": 2.58,
+      "acetic acid (gas)": 1.54
+    }
+  },
+  "13": {
+    "n": 47,
+    "pcf_mean": 0.9154,
+    "pcf_median": 0.15,
+    "pcf_std": 1.9732,
+    "pcf_min": 0.001,
+    "pcf_max": 8.244,
+    "spend_mean": 393.3,
+    "n_high_carbon": 3,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "sodium lauryl sulfate": 83.34,
+      "glass": 7.19,
+      "polypropylene (naphtha cracking)": 1.82,
+      "polyethylene (ethane cracking)": 1.1,
+      "glucose": 0.77,
+      "rubber (natural)": 0.53,
+      "hydrogen": 0.53
+    }
+  },
+  "14": {
+    "n": 39,
+    "pcf_mean": 0.0181,
+    "pcf_median": 0.002,
+    "pcf_std": 0.0697,
+    "pcf_min": 0.001,
+    "pcf_max": 0.433,
+    "spend_mean": 277.21,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "phosphate buffered saline": 87.37,
+      "bovine serum albumin": 3.33,
+      "glass": 2.28,
+      "monoclonal antibody": 1.67,
+      "tris buffered saline": 0.92,
+      "sodium azide": 0.82,
+      "protein": 0.72,
+      "sucrose": 0.66
+    }
+  },
+  "15": {
+    "n": 28,
+    "pcf_mean": 0.0063,
+    "pcf_median": 0.005,
+    "pcf_std": 0.0084,
+    "pcf_min": 0.001,
+    "pcf_max": 0.047,
+    "spend_mean": 247.9,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "phosphate buffered saline": 46.5,
+      "glass": 42.61,
+      "bovine serum albumin": 4.73,
+      "rubber (natural)": 2.94,
+      "protein": 0.87,
+      "iron": 0.71
+    }
+  },
+  "16": {
+    "n": 24,
+    "pcf_mean": 0.1435,
+    "pcf_median": 0.0395,
+    "pcf_std": 0.2565,
+    "pcf_min": 0.001,
+    "pcf_max": 1.08,
+    "spend_mean": 449.42,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "aqueous solution": 68.8,
+      "polypropylene (naphtha cracking)": 16.48,
+      "glycerine": 2.11,
+      "proprietary mix": 2.05,
+      "polypropylene": 1.66,
+      "nucleotides": 1.39,
+      "ultrapure water": 1.39,
+      "magnesium chloride": 0.93
+    }
+  },
+  "17": {
+    "n": 62,
+    "pcf_mean": 0.1462,
+    "pcf_median": 0.023,
+    "pcf_std": 0.3059,
+    "pcf_min": 0.001,
+    "pcf_max": 1.697,
+    "spend_mean": 274.47,
+    "n_high_carbon": 0,
+    "n_low_carbon": 3,
+    "top_materials": {
+      "sodium chloride": 86.08,
+      "protein": 2.87,
+      "glass": 2.85,
+      "sodium phosphate dibasic": 1.49,
+      "water": 1.14,
+      "glucose": 0.77
+    }
+  },
+  "18": {
+    "n": 36,
+    "pcf_mean": 0.0026,
+    "pcf_median": 0.001,
+    "pcf_std": 0.0036,
+    "pcf_min": 0.001,
+    "pcf_max": 0.017,
+    "spend_mean": 243.18,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "sodium chloride": 50.29,
+      "glass": 39.93,
+      "protein": 3.94,
+      "rubber (natural)": 2.04,
+      "assembly": 0.83,
+      "albumin": 0.83,
+      "sodium azide": 0.6,
+      "dimethyl sulfoxide": 0.5
+    }
+  },
+  "19": {
+    "n": 65,
+    "pcf_mean": 0.4532,
+    "pcf_median": 0.25,
+    "pcf_std": 0.4527,
+    "pcf_min": 0.019,
+    "pcf_max": 2.056,
+    "spend_mean": 510.17,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "corrugated box": 58.14,
+      "glass": 7.03,
+      "paper (kraftliner)": 6.71,
+      "polypropylene (naphtha cracking)": 5.99,
+      "polystyrene": 5.1,
+      "water": 4.35,
+      "glycerine": 0.89,
+      "aluminum": 0.78
+    }
+  },
+  "20": {
+    "n": 111,
+    "pcf_mean": 1.098,
+    "pcf_median": 0.023,
+    "pcf_std": 9.14,
+    "pcf_min": 0.001,
+    "pcf_max": 95.983,
+    "spend_mean": 255.23,
+    "n_high_carbon": 2,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "glycerine": 63.25,
+      "glass": 7.7,
+      "polypropylene (naphtha cracking)": 6.67,
+      "tris(hydroxymethyl)aminomethane hydrochloride": 4.75,
+      "water": 2.73,
+      "potassium phosphate": 2.53,
+      "sodium chloride": 2.5,
+      "potassium chloride": 2.06
+    }
+  },
+  "21": {
+    "n": 159,
+    "pcf_mean": 0.3741,
+    "pcf_median": 0.167,
+    "pcf_std": 0.6888,
+    "pcf_min": 0.003,
+    "pcf_max": 4.064,
+    "spend_mean": 146.63,
+    "n_high_carbon": 0,
+    "n_low_carbon": 1,
+    "top_materials": {
+      "polystyrene": 89.12,
+      "polypropylene (naphtha cracking)": 5.15,
+      "paper (kraftliner)": 0.76,
+      "polyethylene (naphtha cracking)": 0.68,
+      "cotton fabric": 0.55
+    }
+  },
+  "22": {
+    "n": 353,
+    "pcf_mean": 0.4552,
+    "pcf_median": 0.194,
+    "pcf_std": 0.8179,
+    "pcf_min": 0.001,
+    "pcf_max": 6.17,
+    "spend_mean": 220.04,
+    "n_high_carbon": 11,
+    "n_low_carbon": 1,
+    "top_materials": {
+      "polypropylene (naphtha cracking)": 89.57,
+      "polyethylene (naphtha cracking)": 2.0,
+      "paper (kraftliner)": 0.84,
+      "nylon 66 fabric": 0.68,
+      "polyester fabric": 0.66
+    }
+  },
+  "23": {
+    "n": 136,
+    "pcf_mean": 0.1851,
+    "pcf_median": 0.0255,
+    "pcf_std": 0.462,
+    "pcf_min": 0.001,
+    "pcf_max": 3.236,
+    "spend_mean": 296.2,
+    "n_high_carbon": 1,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "glass": 77.93,
+      "rubber (natural)": 3.14,
+      "aluminum": 2.68,
+      "polystyrene": 1.86,
+      "polypropylene (naphtha cracking)": 1.39,
+      "glycerine": 1.18,
+      "sodium chloride": 0.76,
+      "phosphate buffer": 0.72
+    }
+  },
+  "24": {
+    "n": 35,
+    "pcf_mean": 0.0352,
+    "pcf_median": 0.009,
+    "pcf_std": 0.0486,
+    "pcf_min": 0.001,
+    "pcf_max": 0.132,
+    "spend_mean": 288.22,
+    "n_high_carbon": 0,
+    "n_low_carbon": 0,
+    "top_materials": {
+      "water": 49.89,
+      "glass": 43.76,
+      "rubber (natural)": 2.51,
+      "aluminum": 1.63
+    }
+  },
+  "25": {
+    "n": 298,
+    "pcf_mean": 0.1806,
+    "pcf_median": 0.019,
+    "pcf_std": 0.5972,
+    "pcf_min": 0.001,
+    "pcf_max": 6.527,
+    "spend_mean": 302.93,
+    "n_high_carbon": 1,
+    "n_low_carbon": 32,
+    "top_materials": {
+      "water": 85.4,
+      "glass": 2.25,
+      "glycerine": 1.33,
+      "glucose": 0.76,
+      "polypropylene (naphtha cracking)": 0.72,
+      "sodium chloride": 0.64,
+      "iron": 0.57
+    }
+  },
+  "26": {
+    "n": 332,
+    "pcf_mean": 1.322,
+    "pcf_median": 0.1725,
+    "pcf_std": 6.6857,
+    "pcf_min": 0.001,
+    "pcf_max": 80.498,
+    "spend_mean": 204.48,
+    "n_high_carbon": 39,
+    "n_low_carbon": 3,
+    "top_materials": {
+      "tryptone": 1.49,
+      "mannitol": 1.47,
+      "polyethylene glycol sorbitan monolaurate": 1.3,
+      "polyethylene glycol": 1.23,
+      "potassium chloride": 1.2,
+      "guanidine hydrochloride": 1.2,
+      "phenol": 1.2,
+      "collagenase enzyme": 1.18
+    }
+  }
+}

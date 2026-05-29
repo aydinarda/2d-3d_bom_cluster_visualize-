@@ -1,0 +1,7 @@
+# Streamlit Cloud deployment — app.py only
+# (generate_data.py is run locally; hdbscan/sklearn not needed here)
+streamlit>=1.32.0
+plotly>=5.20.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=14.0.0
