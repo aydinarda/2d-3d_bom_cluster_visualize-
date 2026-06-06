@@ -24,6 +24,37 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+# ── Password gate ──────────────────────────────────────────────────────────────
+def check_password() -> bool:
+    """Show a login form and return True once the correct password is entered."""
+
+    def _password_entered():
+        if st.session_state["_password_input"] == st.secrets.get("password", ""):
+            st.session_state["password_correct"] = True
+            del st.session_state["_password_input"]
+        else:
+            st.session_state["password_correct"] = False
+
+    if st.session_state.get("password_correct"):
+        return True
+
+    st.markdown("## 🔬 BOM Space Explorer")
+    st.caption("Terralytiq Pilot — Component Cluster Analysis")
+    st.text_input(
+        "Password",
+        type="password",
+        placeholder="Enter the access password",
+        on_change=_password_entered,
+        key="_password_input",
+    )
+    if st.session_state.get("password_correct") is False:
+        st.error("Incorrect password. Please try again.")
+    return False
+
+
+if not check_password():
+    st.stop()
+
 # ── Paths ──────────────────────────────────────────────────────────────────────
 HERE      = Path(__file__).parent
 DATA_FILE = HERE / "data" / "bom_clusters.parquet"
